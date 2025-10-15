@@ -1,25 +1,13 @@
 {
   "name": "line-bot",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "main": "api/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node api/index.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "@line/bot-sdk": "^10.3.0",
     "express": "^5.1.0",
     "googleapis": "^162.0.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/3h-Neurosurgery/Line-bot.git"
-  },
-  "bugs": {
-    "url": "https://github.com/3h-Neurosurgery/Line-bot/issues"
-  },
-  "homepage": "https://github.com/3h-Neurosurgery/Line-bot#readme"
+  }
 }
